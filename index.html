@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SHAHADAT STORE</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #101010;
+      color: white;
+      font-family: Arial, sans-serif;
+    }
+
+    header {
+      background: #080808;
+      padding: 18px;
+      border-bottom: 1px solid #c9a443;
+      text-align: center;
+    }
+
+    .logo {
+      color: #d8b65c;
+      font-size: 25px;
+      font-weight: bold;
+      letter-spacing: 2px;
+    }
+
+    header p {
+      color: #aaa;
+      font-size: 12px;
+      margin-top: 6px;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 22px;
+      padding: 15px 8px;
+      flex-wrap: wrap;
+      background: #171717;
+    }
+
+    nav a {
+      color: #e0c16b;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 65px 18px;
+      background: linear-gradient(135deg, #171717, #29200d);
+    }
+
+    .hero h1 {
+      color: #e4c36b;
+      font-size: 34px;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      color: #ddd;
+      line-height: 1.8;
+      margin-bottom: 25px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #d6b45a;
+      color: #111;
+      padding: 13px 25px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 35px 16px;
+    }
+
+    .heading {
+      color: #e0bf65;
+      text-align: center;
+      font-size: 24px;
+      margin-bottom: 25px;
+    }
+
+    .categories, .products {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+      max-width: 850px;
+      margin: auto;
+    }
+
+    .category, .product {
+      background: #1d1d1d;
+      border: 1px solid #5a4820;
+      border-radius: 9px;
+      padding: 22px 10px;
+      text-align: center;
+    }
+
+    .category {
+      color: #e4c36b;
+      font-size: 18px;
+    }
+
+    .product .photo {
+      font-size: 42px;
+      margin-bottom: 12px;
+    }
+
+    .product h3 {
+      color: #e4c36b;
+      margin-bottom: 9px;
+    }
+
+    .product p {
+      color: #bbb;
+      font-size: 14px;
+      margin-bottom: 14px;
+    }
+
+    .price {
+      color: #e4c36b;
+      font-weight: bold;
+      font-size: 18px;
+    }
+
+    .search {
+      display: block;
+      width: 90%;
+      max-width: 450px;
+      margin: 0 auto 25px;
+      padding: 13px;
+      border-radius: 6px;
+      border: 1px solid #b99a48;
+      background: #222;
+      color: white;
+    }
+
+    .contact {
+      background: #1a1a1a;
+      text-align: center;
+      line-height: 2;
+    }
+
+    .contact h2 {
+      color: #e4c36b;
+      margin-bottom: 12px;
+    }
+
+    footer {
+      background: #080808;
+      text-align: center;
+      padding: 20px;
+      color: #aaa;
+      font-size: 13px;
+      border-top: 1px solid #59491f;
+    }
+
+    @media (min-width: 650px) {
+      .categories, .products {
+        grid-template-columns: repeat(3, 1fr);
+      }
+      .hero h1 {
+        font-size: 48px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">SHAHADAT STORE</div>
+    <p>আপনার বিশ্বস্ত অনলাইন মার্কেটপ্লেস</p>
+  </header>
+
+  <nav>
+    <a href="#home">হোম</a>
+    <a href="#categories">বিভাগ</a>
+    <a href="#products">পণ্য</a>
+    <a href="#contact">যোগাযোগ</a>
+  </nav>
+
+  <div class="hero" id="home">
+    <h1>স্বাগতম শাহাদাত স্টোরে</h1>
+    <p>
+      মুদিপণ্য, প্রসাধনী ও পোশাকের বিশ্বস্ত ঠিকানা।<br>
+      আপনার পছন্দের পণ্য কিনুন সহজেই।
+    </p>
+    <a href="#products" class="btn">কেনাকাটা শুরু করুন</a>
+  </div>
+
+  <section id="categories">
+    <h2 class="heading">আমাদের বিভাগ</h2>
+    <div class="categories">
+      <div class="category">🛒 মুদিপণ্য</div>
+      <div class="category">💄 প্রসাধনী</div>
+      <div class="category">👕 কাপড়</div>
+    </div>
+  </section>
+
+  <section id="products">
+    <h2 class="heading">জনপ্রিয় পণ্য</h2>
+
+    <input
+      class="search"
+      type="search"
+      placeholder="পণ্য খুঁজুন..."
+    >
+
+    <div class="products">
+      <div class="product">
+        <div class="photo">🛍️</div>
+        <h3>নতুন পণ্য</h3>
+        <p>শীঘ্রই পণ্যের বিস্তারিত আসছে</p>
+        <div class="price">৳ ০০০</div>
+      </div>
+
+      <div class="product">
+        <div class="photo">💄</div>
+        <h3>কসমেটিকস</h3>
+        <p>শীঘ্রই পণ্যের বিস্তারিত আসছে</p>
+        <div class="price">৳ ০০০</div>
+      </div>
+
+      <div class="product">
+        <div class="photo">👔</div>
+        <h3>পোশাক</h3>
+        <p>শীঘ্রই পণ্যের বিস্তারিত আসছে</p>
+        <div class="price">৳ ০০০</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>যোগাযোগ করুন</h2>
+    <p>WhatsApp: +8801635208123</p>
+    <p>বিকাশ: 01635208123</p>
+    <p>নগদ: 01939450010</p>
+    <p>ডেলিভারি: ঢাকা ও আশপাশের এলাকায়</p>
+  </section>
+
+  <footer>
+    © 2026 SHAHADAT STORE. All Rights Reserved.
+  </footer>
+
+</body>
+</html>
